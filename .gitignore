@@ -1,0 +1,15 @@
+# R session cruft
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Do NOT commit superseded v1 scripts if present
+# montecarlo_model.R
+# wealth_concentration_model.R
+.DS_Store
